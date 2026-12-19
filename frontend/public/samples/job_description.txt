@@ -1,0 +1,32 @@
+AI/ML Engineer – Generative AI (Mid-level)
+Company: Nimbus Labs (Bengaluru / Hybrid)
+
+About the role
+We are building AI copilots for enterprise customers. You will design, build and ship LLM-powered features end to end — from prototyping prompts and retrieval pipelines to deploying reliable, monitored services in production.
+
+Responsibilities
+- Build Retrieval-Augmented Generation (RAG) pipelines using LLM APIs (OpenAI, Gemini or open-source models).
+- Design and evaluate prompts, embeddings and vector search for accuracy and latency.
+- Develop production REST APIs in Python (FastAPI preferred) to serve ML/LLM features.
+- Containerise and deploy services on cloud infrastructure (AWS or GCP) with CI/CD.
+- Set up evaluation, monitoring and guardrails for model quality, cost and safety.
+- Collaborate with product and frontend teams to ship user-facing AI features.
+
+Requirements (must have)
+- 2+ years of professional experience in machine learning or AI engineering.
+- Strong Python skills.
+- Hands-on experience with LLMs and prompt engineering.
+- Experience building RAG systems with vector databases (e.g. Pinecone, FAISS, Chroma, pgvector).
+- Experience building REST APIs.
+- Solid understanding of ML fundamentals (PyTorch or TensorFlow, model evaluation).
+- Docker and cloud deployment experience (AWS or GCP).
+
+Nice to have
+- LangChain or LlamaIndex
+- Fine-tuning or LoRA experience
+- MLOps tools (MLflow, Kubernetes)
+- SQL and data pipelines
+- Frontend exposure (React / Next.js)
+
+Education
+Bachelor's degree in Computer Science, Data Science or a related field, or equivalent practical experience.
