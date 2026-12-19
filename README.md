@@ -4,6 +4,10 @@ Nexora ranks resumes against a job description. You paste the job, drop in the P
 
 Made for the SuperKreatives Buildathon (AI HR Recruiter Agent problem).
 
+Live site: https://nexora-ai-lime-two.vercel.app
+
+No setup is needed there. Choose "Screen resumes" and then "Try demo data".
+
 ## How the scoring works
 
 First the model (OpenAI) reads the job description and lists the must-haves and nice-to-haves. Then it goes through each resume and marks every requirement as strong, partial or missing. Anything it marks as a match needs a quote from the resume.
@@ -57,6 +61,20 @@ The tests use a fake model, so they don't need a key. Run `pytest` inside `backe
 ## Built with
 
 Next.js, TypeScript, Tailwind and Recharts in front. FastAPI, PyMuPDF and the OpenAI API behind. There's no database: screenings stay in your browser's localStorage.
+
+## How I built it
+
+I started from the problem statement: recruiters get too many resumes and need to know who to call first, and why. From that I wrote a brief covering the features, the stack and the order to build them in.
+
+My decisions:
+
+- OpenAI as the model, instead of Gemini
+- The name Nexora AI and its tagline
+- Cards for the dashboard, with the job board logos on the platform suggestions
+- A black front page and sidebar, with light pages for the actual work
+- The card and front page designs, which I found on 21st.dev
+
+I reviewed each version, asked for changes, set up the API key and deployed it on Vercel.
 
 ## Credits
 
